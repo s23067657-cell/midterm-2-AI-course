@@ -104,9 +104,9 @@ Why (at most 40 words): Accuracy rises only from 61% to 69% while tokens grow ab
 
 ### Q2
 
-Number: 14800
+Number: 15060
 
-Why (at most 40 words): An agent resends its whole context at every step, so unused skill bodies are paid for again each step and fill the context window, leaving less room for relevant information.
+Why: Skill loading keeps unused descriptions and bodies out of the context. In an agent run, this saving matters even more because the context is sent repeatedly at every step, increasing token costs and reducing space for relevant information.
 
 ### Q3
 
